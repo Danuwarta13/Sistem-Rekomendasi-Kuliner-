@@ -1,0 +1,29 @@
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+
+.scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+/* Efek hover modern */
+#prevBtn:hover,
+#nextBtn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    background-color: white;
+}
+
+/* Animasi klik */
+#prevBtn:active,
+#nextBtn:active {
+    transform: scale(0.95);
+}
+
+/* Responsive card */
+@media (max-width: 640px) {
+    .snap-start {
+        width: 260px;
+    }
+}
